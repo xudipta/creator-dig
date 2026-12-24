@@ -30,3 +30,7 @@ Say what you want in plain words:
 - It does not predict views. Its attention advice is a reasoned guess to test.
 - The plugin has no server of its own and collects nothing. Your answers stay in your conversation with your AI tool.
 - The skills use the open Agent Skills format. So far they have only been tested in Claude Code.
+
+## Licence
+
+MIT. See `LICENSE`. It covers this plugin folder only.
