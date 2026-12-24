@@ -1,0 +1,32 @@
+# creator-dig
+
+Generic input makes generic scripts. This plugin interviews you first, then writes a Reel, Short or TikTok script from your own stories and opinions.
+
+## Use it
+
+Say what you want in plain words:
+
+- "Help me make a reel about freelance pricing"
+- "Here are my notes, find me an angle"
+- "Where will people drop off in this script?"
+
+| Skill | What it does |
+|---|---|
+| `dig` | Interviews you, then takes you through to a finished script |
+| `angle` | Finds 3 angles in your material that only you could make |
+| `script` | Writes the script using only facts you gave |
+| `attention-check` | Marks where viewers may leave a script, and fixes it |
+
+## Install in Claude Code
+
+```
+/plugin marketplace add xudipta/creator-wf
+/plugin install creator-dig@creator-wf
+```
+
+## Good to know
+
+- It never invents your stories, numbers or results.
+- It does not predict views. Its attention advice is a reasoned guess to test.
+- The plugin has no server of its own and collects nothing. Your answers stay in your conversation with your AI tool.
+- The skills use the open Agent Skills format. So far they have only been tested in Claude Code.
