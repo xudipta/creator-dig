@@ -1,0 +1,8 @@
+{
+  "name": "creator-dig",
+  "version": "0.1.0",
+  "description": "Interviews you for the stories and opinions only you have, then shapes them into a short-form video script that holds attention.",
+  "author": { "name": "xudipta" },
+  "repository": "https://github.com/xudipta/creator-wf",
+  "keywords": ["creators", "script", "short-form", "reels", "shorts"]
+}
