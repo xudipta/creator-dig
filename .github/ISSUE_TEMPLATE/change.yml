@@ -1,5 +1,5 @@
-name: Repo or pipeline change
-description: A change to code, docs, CI or channel profiles
+name: Change
+description: A change to code, skills, docs or CI
 labels: [chore]
 body:
   - type: textarea
