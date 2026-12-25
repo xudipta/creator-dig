@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0
+
+- New `video` skill: turns a script and your brand kit into a silent vertical video with animated text, staged chats and a logo ending
+- It stops on text that is too long or too quick to read, poor contrast, unlabelled staged chats, and anything your brand kit doesn't allow
+- The brand kit can now hold video colours and a font
+
+Video needs a tool that can run commands, such as Claude Code, plus Node 22.19 or newer and FFmpeg. It is made with HyperFrames, which is free and open source.
+
 ## 0.1.0
 
 First version.

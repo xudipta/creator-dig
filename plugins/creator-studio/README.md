@@ -7,10 +7,12 @@ Your brand in one place, so every video says true things in the same voice. It p
 - "Make a brand kit for my bakery, here's our website"
 - "What can we honestly claim about our app?"
 - "Check this script against our brand"
+- "Turn this script into an animated reel"
 
 | Skill | What it does |
 |---|---|
 | `brand` | Builds your brand kit, asks for proof of each claim, and checks scripts against it |
+| `video` | Turns a script into a silent, animated vertical video in your colours |
 
 ## Install
 
@@ -30,7 +32,9 @@ To update, see the [main README](../../README.md#update).
 - Your brand details stay in your own project or chat. They are never stored in the plugin.
 - A claim without proof goes on a "not yet" list and stays out of your scripts.
 - The check catches words and numbers. It can't tell whether a sentence is misleading, so read the script too.
-- Voice, music and video are planned next. They are not here yet.
+- Videos have no voice or music yet. Voice is planned next.
+- `video` needs a tool that can run commands, such as Claude Code, plus Node 22.19 or newer and [FFmpeg](https://ffmpeg.org). It uses [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache 2.0), which it downloads on first use.
+- It never posts anything. Every video is a draft until you approve it.
 - So far it has only been tested in Claude Code.
 
 ## Licence
