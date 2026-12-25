@@ -9,7 +9,7 @@
 A free plugin for Reels, Shorts and TikTok. It interviews you, finds your angle, writes the script,<br>flags where viewers may drop off, and shows you how to say it.
 
 [![CI](https://github.com/xudipta/creator-dig/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xudipta/creator-dig/actions/workflows/ci.yml)
-[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](plugins/creator-dig/LICENSE)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757)](#quick-start)
 
 [Quick start](#quick-start) · [Why creator-dig](#why-creator-dig) · [Skills](#skills) · [Privacy](#privacy) · [Contributing](#contributing)
@@ -77,10 +77,10 @@ creator-dig has no server and collects nothing. Your answers stay in your conver
 
 ## Contributing
 
-Ideas and bug reports are welcome in [issues](https://github.com/xudipta/creator-dig/issues). Please open one before a pull request, and don't post private stories or real client details. [`CLAUDE.md`](CLAUDE.md) has the project brief and repo rules.
+Ideas and bug reports are welcome, and you don't need to be a developer. See [`CONTRIBUTING.md`](CONTRIBUTING.md), and please don't post private stories or real client details.
 
 [`archive/`](archive/) holds an earlier video-making pipeline, kept for reference.
 
 ## Licence
 
-The plugin is released under the [MIT licence](plugins/creator-dig/LICENSE).
+Released under the [MIT licence](LICENSE).
