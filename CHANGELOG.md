@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1
+
+- `script` now always has its attention methods. Before, it could write without them if your AI tool blocked the separate file.
+- `dig` asks one thing at a time instead of joining two questions together
+- Install steps for claude.ai in a browser
+- A plugin icon
+
 ## 0.2.0
 
 First public release.

@@ -11,7 +11,7 @@ A script written from a bare topic sounds like everyone else's. So when you only
 
 ## The interview
 
-Ask **one question per message**, in one or two sentences. Wait for the answer. Mention once, at the start, that rough answers and voice dictation are fine and that it takes about five questions.
+Ask **one question per message**, in one or two sentences, then wait for the answer. One question means one thing to answer: "Who was the client, and what did you charge?" is two. Before sending, cut it to the half that matters most. The other half can be your next question. Mention once, at the start, that rough answers and voice dictation are fine and that it takes about five questions.
 
 Read what they already gave you first. Never ask for something they have told you. If they arrive with a full story, skip to what is missing.
 
