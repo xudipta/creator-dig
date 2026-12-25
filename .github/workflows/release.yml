@@ -1,9 +1,9 @@
 name: Release
 
-# Push a tag such as v0.2.0 to publish that version.
+# Push a tag such as creator-dig-v0.3.0 to publish that version of that plugin.
 on:
   push:
-    tags: ["v*"]
+    tags: ["creator-*-v*"]
 
 permissions:
   contents: write
@@ -33,5 +33,6 @@ jobs:
 
       - name: Publish
         run: |
-          awk -v v="${TAG#v}" '/^## /{on=($2==v);next} on' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
-          gh release create "$TAG" --verify-tag --title "creator-dig $TAG" --notes-file "$RUNNER_TEMP/notes.md"
+          plugin="${TAG%-v*}"; version="${TAG##*-v}"
+          awk -v v="$version" '/^## /{on=($2==v);next} on' "plugins/$plugin/CHANGELOG.md" > "$RUNNER_TEMP/notes.md"
+          gh release create "$TAG" --verify-tag --title "$plugin v$version" --notes-file "$RUNNER_TEMP/notes.md"
