@@ -15,7 +15,7 @@ Say what you want in plain words:
 | Skill | What it does |
 |---|---|
 | `dig` | Interviews you, then takes you through to a finished script |
-| `angle` | Finds 3 angles in your material that only you could make |
+| `angle` | Finds up to three angles in your material that only you could make |
 | `script` | Writes the script using only facts you gave |
 | `attention-check` | Marks where viewers may leave a script, and fixes it |
 | `delivery` | Adds acting notes: what each line feels like and how to say it |
@@ -30,6 +30,12 @@ Say what you want in plain words:
 /plugin marketplace add xudipta/creator-dig
 /plugin install creator-dig@creator-dig
 ```
+
+To update, see the [main README](../../README.md#update).
+
+## Making videos for a business?
+
+[creator-studio](../creator-studio/README.md) builds a one-page brand card with claims you can back up. Paste it into your chat and this plugin writes inside it.
 
 ## Good to know
 

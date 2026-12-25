@@ -19,7 +19,7 @@ This repo is public. Don't post real client names, private stories or interviews
 
 ## What fits
 
-- Skills are plain `SKILL.md` files in `plugins/creator-dig/skills/`. Keep them free of features that only one AI tool has.
+- Skills are plain `SKILL.md` files in `plugins/<plugin>/skills/`. Keep them free of features that only one AI tool has.
 - Write for creators, not developers.
 - The plugin never invents a creator's stories, numbers or results.
 - No virality scores or promises.

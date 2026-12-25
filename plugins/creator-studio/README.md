@@ -23,6 +23,8 @@ Your brand in one place, so every video says true things in the same voice. It p
 /plugin install creator-studio@creator-dig
 ```
 
+To update, see the [main README](../../README.md#update).
+
 ## Good to know
 
 - Your brand details stay in your own project or chat. They are never stored in the plugin.
