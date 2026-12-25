@@ -20,7 +20,7 @@ Making videos is out of scope for now. The earlier video pipeline is in `archive
 
 ## Archive
 
-`archive/` holds the old video pipeline (channels, pipeline, tests, output). Leave it alone unless asked. The owner will decide later what to delete and what to keep. CI still tests it.
+`archive/` holds the old video pipeline (channels, pipeline, tests, output). Leave it alone unless asked. The owner will decide later what to delete and what to keep. Its tests run in their own workflow, only when `archive/` changes.
 
 ## Repo rules (apply to every change, including docs)
 
@@ -43,6 +43,10 @@ Other rules:
 - One issue and one PR per logical change. Keep PRs small.
 - Never commit secrets or large video files.
 - Do not ask again about these rules. If a rule blocks the work, say so and ask one short question.
+
+## Releases
+
+A release PR bumps `version` in `plugin.json` and adds a matching entry at the top of `CHANGELOG.md`. After it is merged, push a tag such as `v0.2.0` from `main` and the release workflow publishes it. Run `node scripts/check.mjs` to check versions, skills and links locally.
 
 ## Working agreements
 

@@ -1,0 +1,37 @@
+name: Release
+
+# Push a tag such as v0.2.0 to publish that version.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Tag is on main
+        run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+
+      - name: Tag, plugin and changelog versions match
+        run: node scripts/check.mjs "$TAG"
+
+      - name: Plugin is valid
+        run: |
+          npm install -g --silent @anthropic-ai/claude-code
+          claude plugin validate . --strict
+          for p in plugins/*/; do claude plugin validate "$p" --strict; done
+
+      - name: Publish
+        run: |
+          awk -v v="${TAG#v}" '/^## /{on=($2==v);next} on' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          gh release create "$TAG" --verify-tag --title "creator-dig $TAG" --notes-file "$RUNNER_TEMP/notes.md"

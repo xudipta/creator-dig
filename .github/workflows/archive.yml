@@ -1,0 +1,44 @@
+name: Archive
+
+# The archived video pipeline is tested only when it changes.
+on:
+  pull_request:
+    paths: ["archive/**", ".github/workflows/archive.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Every archived channel has a profile
+        run: |
+          status=0
+          for d in archive/channels/*/; do
+            [ -d "$d" ] || continue
+            if [ ! -f "${d}profile.md" ]; then
+              echo "::error::${d} is missing profile.md"; status=1
+            fi
+          done
+          exit $status
+
+      - name: Python syntax check
+        run: |
+          files=$(git ls-files '*.py')
+          [ -z "$files" ] || python3 -m py_compile $files
+
+      - name: Shell script syntax check
+        run: |
+          files=$(git ls-files '*.sh')
+          [ -z "$files" ] || for f in $files; do bash -n "$f"; done
+
+      - name: Install test tools
+        run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg python3-pil
+
+      - name: Offline tests
+        run: |
+          for t in archive/tests/test_*.sh; do [ -f "$t" ] && bash "$t"; done
