@@ -22,8 +22,8 @@ Say what you want in plain words:
 ## Install in Claude Code
 
 ```
-/plugin marketplace add xudipta/creator-wf
-/plugin install creator-dig@creator-wf
+/plugin marketplace add xudipta/creator-dig
+/plugin install creator-dig@creator-dig
 ```
 
 ## Good to know
