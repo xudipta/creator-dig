@@ -12,7 +12,7 @@ Your brand in one place, so every video says true things in the same voice. It p
 | Skill | What it does |
 |---|---|
 | `brand` | Builds your brand kit, asks for proof of each claim, and checks scripts against it |
-| `video` | Turns a script into a silent, animated vertical video in your colours |
+| `video` | Turns a script into a silent, animated vertical video in your colours, with screen recordings of your product if you have them |
 
 ## Install
 

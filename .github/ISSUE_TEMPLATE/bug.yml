@@ -25,4 +25,4 @@ body:
     id: tool
     attributes:
       label: Which AI tool and plugin version?
-      placeholder: Claude Code, creator-dig 0.3.0 or creator-studio 0.2.0
+      placeholder: Claude Code, creator-dig 0.3.0 or creator-studio 0.3.0
