@@ -10,6 +10,7 @@ A free plugin for Reels, Shorts and TikTok. It interviews you, finds your angle,
 
 [![CI](https://github.com/xudipta/creator-dig/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xudipta/creator-dig/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
+[![Releases](https://img.shields.io/badge/releases-changelog-6e7781)](https://github.com/xudipta/creator-dig/releases)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757)](#quick-start)
 
 [Quick start](#quick-start) · [Why creator-dig](#why-creator-dig) · [Skills](#skills) · [Privacy](#privacy) · [Contributing](#contributing)
@@ -27,22 +28,55 @@ A free plugin for Reels, Shorts and TikTok. It interviews you, finds your angle,
 
 ## Quick start
 
-**In a browser:** open [claude.ai/plugins](https://claude.ai/plugins), choose **Add**, then **Add marketplace**, enter `xudipta/creator-dig` and install creator-dig.
+This repo has two plugins. Install one or both.
 
-**In Claude Code:**
+| Plugin | Choose it if you want to | What it adds |
+|---|---|---|
+| **creator-dig** | Find your story and write the script | `dig`, `angle`, `script`, `attention-check`, `delivery` |
+| **creator-studio** | Keep your business's videos true and on brand | `brand` |
+
+Most creators only need creator-dig.
+
+### In a browser
+
+1. Open [claude.ai/plugins](https://claude.ai/plugins) and choose **Add**, then **Add marketplace**.
+2. Enter `xudipta/creator-dig`.
+3. Install creator-dig, creator-studio or both.
+
+### In Claude Code
+
+Add the marketplace once:
 
 ```
 /plugin marketplace add xudipta/creator-dig
-/plugin install creator-dig@creator-dig
 ```
 
-Then say what you want to make:
+Then install what you need:
+
+```
+/plugin install creator-dig@creator-dig
+/plugin install creator-studio@creator-dig
+```
+
+### Try it
 
 ```
 Help me make a reel about freelance pricing
 ```
 
 It asks about five short questions, one at a time. Rough answers and voice dictation are fine.
+
+### Update
+
+In a terminal, run these, then restart Claude Code:
+
+```
+claude plugin marketplace update creator-dig
+claude plugin update creator-dig@creator-dig
+claude plugin update creator-studio@creator-dig
+```
+
+See what changed in [Releases](https://github.com/xudipta/creator-dig/releases).
 
 ## Why creator-dig
 
@@ -62,6 +96,8 @@ Give an AI tool only a topic and you get the script everyone else gets. creator-
 
 ## Skills
 
+### creator-dig
+
 Use the whole workflow, or start at any step. Bring notes to `angle`, or a finished draft to `attention-check`.
 
 | Skill | Ask it | You get |
@@ -72,21 +108,19 @@ Use the whole workflow, or start at any step. Bring notes to `angle`, or a finis
 | [`attention-check`](plugins/creator-dig/skills/attention-check/SKILL.md) | "Where will people drop off in this?" | The weak lines, with better ones |
 | [`delivery`](plugins/creator-dig/skills/delivery/SKILL.md) | "I sound flat when I read this" | How each line should feel and sound |
 
+### creator-studio
+
+| Skill | Ask it | You get |
+|---|---|---|
+| [`brand`](plugins/creator-studio/skills/brand/SKILL.md) | "Make a brand kit from our website" | What you can honestly claim, how you sound and look, on one page |
+
+It asks how you know each claim is true. Paste the page into any chat and creator-dig writes inside it. Then ask `brand` to check the script. Voice, music and video are planned next.
+
 The skills use the open Agent Skills format. So far they have only been tested in Claude Code.
-
-## creator-studio
-
-A second, optional plugin for businesses. Its [`brand`](plugins/creator-studio/skills/brand/SKILL.md) skill builds a brand kit from your website or a short interview, asks how you know each claim is true, and gives you a one-page card to paste into any chat. creator-dig then writes inside it.
-
-```
-/plugin install creator-studio@creator-dig
-```
-
-Voice, music and video are planned next. See the [creator-studio README](plugins/creator-studio/README.md).
 
 ## Privacy
 
-The plugins have no server and collect nothing. Your answers stay in your conversation with your AI tool.
+The plugins have no server and collect nothing. Your answers stay in your conversation with your AI tool, and a brand kit is saved only in your own project.
 
 ## Contributing
 
