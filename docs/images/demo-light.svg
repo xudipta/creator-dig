@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 476" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">creator-dig turning a vague topic into a script</title>
+<desc id="d">A creator asks for a reel about freelance pricing. creator-dig asks for one specific project. The creator answers "charge what you're worth". It says lots of people say that and asks what happened. The creator tells the bread bag story, and it becomes a 30 second script with timings, lines and shots.</desc>
+<style>
+.a0{opacity:0;animation:a0 24s linear infinite}@keyframes a0{0%,0.00%{opacity:0}1.46%,55.00%{opacity:1}56.46%,100%{opacity:0}}
+.a1{opacity:1;animation:a1 24s linear infinite}@keyframes a1{0%,57.08%{opacity:0}58.54%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a2{opacity:0;animation:a2 24s linear infinite}@keyframes a2{0%,1.25%{opacity:0}2.71%,55.00%{opacity:1}56.46%,100%{opacity:0}}
+.a3{opacity:0;animation:a3 24s linear infinite}@keyframes a3{0%,7.50%{opacity:0}8.96%,55.00%{opacity:1}56.46%,100%{opacity:0}}
+.a4{opacity:0;animation:a4 24s linear infinite}@keyframes a4{0%,17.50%{opacity:0}18.96%,55.00%{opacity:1}56.46%,100%{opacity:0}}
+.a5{opacity:0;animation:a5 24s linear infinite}@keyframes a5{0%,24.17%{opacity:0}25.62%,55.00%{opacity:1}56.46%,100%{opacity:0}}
+.a6{opacity:0;animation:a6 24s linear infinite}@keyframes a6{0%,35.83%{opacity:0}37.29%,55.00%{opacity:1}56.46%,100%{opacity:0}}
+.a7{opacity:1;animation:a7 24s linear infinite}@keyframes a7{0%,57.08%{opacity:0}58.54%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a8{opacity:1;animation:a8 24s linear infinite}@keyframes a8{0%,58.75%{opacity:0}60.21%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a9{opacity:1;animation:a9 24s linear infinite}@keyframes a9{0%,60.42%{opacity:0}61.88%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a10{opacity:1;animation:a10 24s linear infinite}@keyframes a10{0%,62.08%{opacity:0}63.54%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a11{opacity:1;animation:a11 24s linear infinite}@keyframes a11{0%,63.75%{opacity:0}65.21%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a12{opacity:1;animation:a12 24s linear infinite}@keyframes a12{0%,65.42%{opacity:0}66.88%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a13{opacity:1;animation:a13 24s linear infinite}@keyframes a13{0%,67.08%{opacity:0}68.54%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+.a14{opacity:1;animation:a14 24s linear infinite}@keyframes a14{0%,68.75%{opacity:0}70.21%,97.50%{opacity:1}98.96%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){g{animation:none!important}}
+</style>
+<rect x=".75" y=".75" width="878.5" height="474.5" rx="12" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<path d="M1.5 56V13A11.5 11.5 0 0 1 13 1.5H867A11.5 11.5 0 0 1 878.5 13V56Z" fill="#f6f8fa"/><path d="M1 56H879" stroke="#d1d9e0"/>
+<g transform="translate(32 20) scale(0.5)"><rect width="40" height="7" rx="3.5" fill="#59636e" opacity=".45"/><rect y="13" width="30" height="7" rx="3.5" fill="#59636e" opacity=".8"/><rect y="26" width="18" height="7" rx="3.5" fill="#9a6700"/></g><text x="62" y="35" font-size="18" fill="#1f2328" font-weight="600" >creator-dig</text>
+<g class="a0"><text x="848" y="35" font-size="16" fill="#59636e" font-weight="400" text-anchor="end">Interview</text></g>
+<g class="a1"><text x="848" y="35" font-size="16" fill="#59636e" font-weight="400" text-anchor="end">Script</text></g>
+<g class="a2"><text x="48" y="100" font-size="18" fill="#59636e" font-weight="600" >You</text><text x="178" y="100" font-size="20" fill="#1f2328" font-weight="400" >Help me make a reel about freelance pricing.</text></g>
+<g class="a3"><rect x="32" y="132" width="3" height="56" rx="1.5" fill="#9a6700"/><text x="48" y="154" font-size="18" fill="#9a6700" font-weight="600" >creator-dig</text><text x="178" y="154" font-size="20" fill="#1f2328" font-weight="400" >Think of one specific project where you got the price</text><text x="178" y="182" font-size="20" fill="#1f2328" font-weight="400" >wrong: who was the client?</text></g>
+<g class="a4"><text x="48" y="236" font-size="18" fill="#59636e" font-weight="600" >You</text><text x="178" y="236" font-size="20" fill="#1f2328" font-weight="400" >Charge what you’re worth, basically.</text></g>
+<g class="a5"><rect x="32" y="268" width="3" height="56" rx="1.5" fill="#9a6700"/><text x="48" y="290" font-size="18" fill="#9a6700" font-weight="600" >creator-dig</text><text x="178" y="290" font-size="20" fill="#1f2328" font-weight="400" >Lots of people say that one, so let’s find your version of it.</text><text x="178" y="318" font-size="20" fill="#1f2328" font-weight="400" >When did you undercharge, and what happened?</text></g>
+<g class="a6"><text x="48" y="372" font-size="18" fill="#59636e" font-weight="600" >You</text><text x="178" y="372" font-size="20" fill="#1f2328" font-weight="400" >My best client was 40 percent of my income and took</text><text x="178" y="400" font-size="20" fill="#1f2328" font-weight="400" >90 percent of my week. Once he paid me cash in a</text><text x="178" y="428" font-size="20" fill="#1f2328" font-weight="400" >bread bag. I said thank you.</text></g>
+<g class="a7"><text x="32" y="106" font-size="24" fill="#1f2328" font-weight="600" >The bread bag, about 30 seconds</text><text x="32" y="152" font-size="16" fill="#59636e" font-weight="600" >Time</text><text x="120" y="152" font-size="16" fill="#59636e" font-weight="600" >Say</text><text x="600" y="152" font-size="16" fill="#59636e" font-weight="600" >Show</text></g>
+<g class="a8"><path d="M32 168H848" stroke="#d1d9e0"/><text x="32" y="195" font-size="17" fill="#59636e" font-weight="400" >0-3s</text><text x="120" y="195" font-size="19" fill="#1f2328" font-weight="500" >A client once paid me in this.</text><text x="600" y="195" font-size="17" fill="#59636e" font-weight="400" >Bread bag close to the lens</text></g>
+<g class="a9"><path d="M32 209H848" stroke="#d1d9e0"/><text x="32" y="236" font-size="17" fill="#59636e" font-weight="400" >3-8s</text><text x="120" y="236" font-size="19" fill="#1f2328" font-weight="500" >Cash. In a bread bag. And I said thank you.</text><text x="600" y="236" font-size="17" fill="#59636e" font-weight="400" >Lower the bag, then pause</text></g>
+<g class="a10"><path d="M32 250H848" stroke="#d1d9e0"/><text x="32" y="277" font-size="17" fill="#59636e" font-weight="400" >8-12s</text><text x="120" y="277" font-size="19" fill="#1f2328" font-weight="500" >He was my best client. 40 percent of my income.</text><text x="600" y="277" font-size="17" fill="#59636e" font-weight="400" >Text: 40% of my income</text></g>
+<g class="a11"><path d="M32 291H848" stroke="#d1d9e0"/><text x="32" y="318" font-size="17" fill="#59636e" font-weight="400" >12-17s</text><text x="120" y="318" font-size="19" fill="#1f2328" font-weight="500" >But he took 90 percent of my week.</text><text x="600" y="318" font-size="17" fill="#59636e" font-weight="400" >Text: 90% of my week</text></g>
+<g class="a12"><path d="M32 332H848" stroke="#d1d9e0"/><text x="32" y="359" font-size="17" fill="#59636e" font-weight="400" >17-22s</text><text x="120" y="359" font-size="19" fill="#1f2328" font-weight="500" >So I doubled my price. He left the same day.</text><text x="600" y="359" font-size="17" fill="#59636e" font-weight="400" >Straight to camera</text></g>
+<g class="a13"><path d="M32 373H848" stroke="#d1d9e0"/><text x="32" y="400" font-size="17" fill="#59636e" font-weight="400" >22-26s</text><text x="120" y="400" font-size="19" fill="#1f2328" font-weight="500" >I sat in my car and laughed. I was relieved.</text><text x="600" y="400" font-size="17" fill="#59636e" font-weight="400" >You in the driver’s seat</text></g>
+<g class="a14"><path d="M32 414H848" stroke="#d1d9e0"/><text x="32" y="441" font-size="17" fill="#59636e" font-weight="400" >26-30s</text><text x="120" y="441" font-size="19" fill="#1f2328" font-weight="500" >And I still have the bread bag.</text><text x="600" y="441" font-size="17" fill="#59636e" font-weight="400" >Empty bag on your desk</text></g>
+</svg>
