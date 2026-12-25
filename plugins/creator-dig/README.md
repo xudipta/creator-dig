@@ -9,6 +9,7 @@ Say what you want in plain words:
 - "Help me make a reel about freelance pricing"
 - "Here are my notes, find me an angle"
 - "Where will people drop off in this script?"
+- "I sound flat when I read this, how should I say it?"
 
 | Skill | What it does |
 |---|---|
@@ -16,6 +17,7 @@ Say what you want in plain words:
 | `angle` | Finds 3 angles in your material that only you could make |
 | `script` | Writes the script using only facts you gave |
 | `attention-check` | Marks where viewers may leave a script, and fixes it |
+| `delivery` | Adds acting notes: what each line feels like and how to say it |
 
 ## Install in Claude Code
 

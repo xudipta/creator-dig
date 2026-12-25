@@ -28,6 +28,7 @@ Questions that usually work:
 
 - "When did that advice go wrong for you?"
 - "What did you do the day after?"
+- "How did you feel right then?"
 - "What were their exact words?"
 - "What do you do that others in your field would argue with?"
 - "What would you tell a friend about this that you wouldn't post?"
@@ -53,5 +54,6 @@ If they want to stop early or say "just write it", respect that. Write from what
 1. Use the `angle` skill to offer three angles. Let them pick.
 2. Use the `script` skill to write the one they pick.
 3. Use the `attention-check` skill on the draft and fix what it finds before showing it. Show only the improved script.
+4. Offer the `delivery` skill in one line, for notes on how to say it. Don't add them unasked.
 
 If those skills are not available, do the same steps yourself: three angles nobody else could make, then a script using only their facts, then a check for lines where a viewer would leave.
