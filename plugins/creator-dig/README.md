@@ -35,4 +35,4 @@ Say what you want in plain words:
 
 ## Licence
 
-MIT. See `LICENSE`. It covers this plugin folder only.
+MIT. See `LICENSE`.

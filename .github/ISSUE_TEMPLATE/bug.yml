@@ -1,0 +1,28 @@
+name: Something went wrong
+description: A bad question, a generic or invented line, or an install problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please change names and private details before posting.
+  - type: textarea
+    id: typed
+    attributes:
+      label: What did you type?
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What did you get?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: input
+    id: tool
+    attributes:
+      label: Which AI tool and plugin version?
+      placeholder: Claude Code, creator-dig 0.2.0
