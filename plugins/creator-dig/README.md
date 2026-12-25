@@ -19,7 +19,11 @@ Say what you want in plain words:
 | `attention-check` | Marks where viewers may leave a script, and fixes it |
 | `delivery` | Adds acting notes: what each line feels like and how to say it |
 
-## Install in Claude Code
+## Install
+
+**In a browser:** open [claude.ai/plugins](https://claude.ai/plugins), choose **Add**, then **Add marketplace**, enter `xudipta/creator-dig` and install creator-dig.
+
+**In Claude Code:**
 
 ```
 /plugin marketplace add xudipta/creator-dig

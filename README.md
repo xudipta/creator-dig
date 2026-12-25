@@ -27,7 +27,9 @@ A free plugin for Reels, Shorts and TikTok. It interviews you, finds your angle,
 
 ## Quick start
 
-In Claude Code, run:
+**In a browser:** open [claude.ai/plugins](https://claude.ai/plugins), choose **Add**, then **Add marketplace**, enter `xudipta/creator-dig` and install creator-dig.
+
+**In Claude Code:**
 
 ```
 /plugin marketplace add xudipta/creator-dig

@@ -5,8 +5,6 @@ description: Writes a short-form video script (Reel, Short, TikTok, usually 20 t
 
 # Script
 
-Read `references/attention-methods.md` before writing.
-
 If you only have a topic with none of the creator's own material, use the `dig` skill first, or ask one question that gets a specific moment or opinion. If they decline, write it, and say which lines are general advice rather than theirs.
 
 ## Facts
@@ -25,6 +23,20 @@ General facts about the world need to be true too. Flag any you aren't sure of.
 Write for the mouth. Use short sentences, their own phrases, and the words they would use with a friend. Keep good lines exactly as they said them. Avoid stock script phrases such as "here's the thing", "let that sink in", "nobody talks about this" and "it's not X, it's Y".
 
 Aim for about 2.5 spoken words per second: 30 seconds is about 75 words, 45 is about 110, 60 is about 150. Default to 30 to 45 seconds. Shorter is better if nothing is lost.
+
+## Methods to draw on
+
+Established ideas about why people keep watching. Use the ones that fit the material. A script that uses all of them sounds built, not told.
+
+- **Curiosity gap (George Loewenstein):** people want to close a gap once they know enough to care about it. Weak: "You won't believe what happened with my client." Strong: "My best client was the reason I was broke." Always pay it off.
+- **But / therefore (Trey Parker and Matt Stone):** "and then" makes a list. "But" and "so" make a story, because each beat causes the next.
+- **Open loops:** keep one question unanswered until the payoff, and answer small ones along the way.
+- **Peak-end rule (Daniel Kahneman):** people judge an experience mostly by its strongest moment and its end. Give the best detail room and end on a strong line.
+- **Concrete over abstract:** "He paid me in cash, in a bread bag" beats "he was unprofessional".
+- **Benign violation (Peter McGraw), for humour:** funny is wrong and safe at once. If a joke falls flat, it is too safe or too harsh. Aim it at yourself, or make the stakes smaller.
+- **Callback:** plant a small detail early and bring it back at the end with a new meaning.
+- **Change of pace:** when the delivery has been the same for a while, change it with a pause, a closer frame, an object or a very short line. It should mean something.
+- **The loop, optional:** a last line that leads naturally back into the first.
 
 ## Show it
 
