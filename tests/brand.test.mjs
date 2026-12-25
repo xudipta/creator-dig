@@ -61,3 +61,36 @@ test("timings, part-words and symbols don't cause false alarms", () => {
   assert.equal(clean.code, 0, clean.out);
   assert.match(run("script", kit, "We're #1, 100% sure").out, /"#1"[\s\S]*"100%"/);
 });
+
+test("what was tried shows on the card and in the script check", () => {
+  const card = run("card", example()).out;
+  assert.match(card, /Worth showing \(tried 2026-12-20\)\*\*\n- Yesterday's loaves/);
+  assert.match(card, /Keep off camera\*\*\n- The pick-up time page: It showed/);
+  const { code, out } = run("script", example(), "Yesterday's bread is half price.");
+  assert.equal(code, 0, out);
+  assert.match(out, /Keep these out, unless they were fixed after 2026-12-20:\n- The pick-up time page/);
+});
+
+test("a kit for a product nobody has tried has none of that", () => {
+  const kit = example();
+  delete kit.tried;
+  assert.equal(run("check", kit).code, 0);
+  assert.doesNotMatch(run("card", kit).out, /tried|off camera/);
+});
+
+test("what was tried needs a date and reasons", () => {
+  const kit = example();
+  kit.tried = { on: "last week", avoid: [{ what: "The basket" }] };
+  const { code, out } = run("check", kit);
+  assert.equal(code, 1);
+  assert.match(out, /"tried" needs "on"/);
+  assert.match(out, /needs "what" and "why"/);
+});
+
+test("an old try is pointed out, but isn't a mistake", () => {
+  const kit = example();
+  kit.tried.on = "2020-01-01";
+  const { code, out } = run("check", kit);
+  assert.equal(code, 0);
+  assert.match(out, /last tried \d+ days ago/);
+});

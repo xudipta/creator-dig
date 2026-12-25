@@ -35,8 +35,14 @@ function checkKit(kit) {
   for (const note of list(kit.disclaimers)) if (!text(note.when) || !text(note.text)) errors.push("Each disclaimer needs \"when\" and \"text\"");
   for (const [name, value] of Object.entries(kit.look?.colors ?? {}))
     if (!/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(value)) errors.push(`Colour "${name}" should look like #a8642a`);
+  if (kit.tried !== undefined) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(kit.tried?.on ?? "") || Number.isNaN(Date.parse(kit.tried.on))) errors.push('"tried" needs "on", the date it was tried, such as 2026-12-20');
+    for (const item of list(kit.tried?.avoid)) if (!text(item?.what) || !text(item?.why)) errors.push('Each thing to avoid needs "what" and "why"');
+  }
   return errors;
 }
+
+const avoid = (kit) => list(kit.tried?.avoid).map((item) => `${item.what}: ${item.why}`);
 
 function card(kit) {
   const out = [`# ${kit.name} brand card`, ""];
@@ -53,6 +59,8 @@ function card(kit) {
   block("We can't say yet", claims("not_yet").map((claim) => claim.text));
   block("Words to avoid", list(kit.words_to_avoid).length ? [list(kit.words_to_avoid).join(", ")] : []);
   block("Must be shown", list(kit.disclaimers).map((note) => `${note.when}: "${note.text}"`));
+  block(`Worth showing (tried ${kit.tried?.on})`, list(kit.tried?.show));
+  block("Keep off camera", avoid(kit));
   const look = [
     ...Object.entries(kit.look?.colors ?? {}).map(([name, value]) => `${name} ${value}`),
     ...Object.entries(kit.look?.fonts ?? {}).map(([use, font]) => `${use} in ${font}`),
@@ -97,7 +105,11 @@ if (errors.length) {
   console.log(`The kit has ${errors.length} problem(s):\n${errors.map((error) => `- ${error}`).join("\n")}`);
   process.exit(1);
 }
-if (command === "check") console.log("The kit looks complete.");
+if (command === "check") {
+  console.log("The kit looks complete.");
+  const days = Math.floor((Date.now() - Date.parse(kit.tried?.on)) / 86400000);
+  if (days > 60) console.log(`The product was last tried ${days} days ago. Try it again before filming.`);
+}
 if (command === "card") console.log(card(kit));
 if (command === "script") {
   let script;
@@ -109,6 +121,7 @@ if (command === "script") {
   const problems = checkScript(kit, script);
   console.log(problems.length ? problems.map((problem) => `- ${problem}`).join("\n") : "No words, numbers or unproven claims to fix.");
   if (list(kit.disclaimers).length) console.log(`Check these are shown where needed:\n${kit.disclaimers.map((note) => `- ${note.when}: "${note.text}"`).join("\n")}`);
+  if (avoid(kit).length) console.log(`Keep these out, unless they were fixed after ${kit.tried.on}:\n${avoid(kit).map((item) => `- ${item}`).join("\n")}`);
   console.log("This can't judge meaning. Read each line against the approved claims too.");
   process.exit(problems.length ? 1 : 0);
 }

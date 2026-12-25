@@ -115,7 +115,7 @@ Use the whole workflow, or start at any step. Bring notes to `angle`, or a finis
 | [`brand`](plugins/creator-studio/skills/brand/SKILL.md) | "Make a brand kit from our website" | What you can honestly claim, how you sound and look, on one page |
 | [`video`](plugins/creator-studio/skills/video/SKILL.md) | "Turn this script into an animated reel" | A silent vertical video in your colours, with your own screen recordings |
 
-`brand` asks how you know each claim is true. Paste the page into any chat and creator-dig writes inside it. Then ask `brand` to check the script.
+`brand` asks how you know each claim is true. It can also try your app or website as a new customer, to find what is worth filming. Paste the page into any chat and creator-dig writes inside it. Then ask `brand` to check the script.
 
 `video` needs Claude Code or a similar tool, plus Node and FFmpeg. Voice is planned next.
 

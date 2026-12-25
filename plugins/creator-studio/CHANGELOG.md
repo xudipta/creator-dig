@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0
+
+- `brand` can now try your app or website as a new customer, with your permission. It tells you which claims held up, what is worth filming, and what to keep off camera.
+- The brand card and script check show those notes, and `video` uses them
+
 ## 0.3.0
 
 - The `video` skill can now show real screen recordings of an app or website, with a caption
