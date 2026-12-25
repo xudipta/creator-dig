@@ -1,6 +1,6 @@
 ---
 name: video
-description: Turns a finished short-form script and a brand kit into a vertical 9:16 video with animated text, staged chats and a logo ending, for Reels, Shorts and TikTok. Use when someone has a script and wants the video, reel, short, motion graphic or animated ad made from it without filming.
+description: Turns a finished short-form script and a brand kit into a vertical 9:16 video with animated text, staged chats, real screen recordings and a logo ending, for Reels, Shorts and TikTok. Use when someone has a script and wants the video, reel, short, motion graphic, app demo or animated ad made from it without filming.
 ---
 
 # Video
@@ -44,10 +44,28 @@ Save it as `videos/<short-name>/storyboard.json` in their project:
 ```
 
 - `line` is big text. `chat` is a staged group chat of up to 4 messages. `end` shows the logo and a link.
-- `highlight` picks out words from the text, or from a chat's caption. `tone: "accent"` fills the screen with the brand colour; use it for turns, not every scene.
+- `screen` shows a real recording of an app or website. See below.
+- `highlight` picks out words from the text, or from a chat or recording's caption. `tone: "accent"` fills the screen with the brand colour; use it for turns, not every scene.
 - `image` adds a picture to a `line` or `end` scene. The path starts from the storyboard's folder. Use only images they own or gave you.
 - In a chat, `from: "me"` sits on the right, and the brand's own name gets a brand border. `typed` shows the message being typed.
 - `note` is small print. Every staged chat needs one, such as "Illustrative". Put the brand's disclaimers here too.
+
+### Showing a real product
+
+If the script is about an app or website, ask for a screen recording. The real thing is more convincing than a staged chat.
+
+```
+{ "type": "screen", "seconds": 4, "clip": "order.mp4", "from": 1.5, "focus": 100,
+  "caption": "Order before you leave home", "note": "Real app, made-up order" }
+```
+
+- `clip` is an mp4, mov or webm file next to the storyboard. `from` is the second to start at.
+- Only part of a tall phone screen fits. `focus` picks which part: 0 is the top, 100 the bottom.
+- `caption` is required, up to 36 letters. Use one action per scene, 3 to 5 seconds each.
+
+Ask them to record on a phone, held upright, with notifications off, large text, and made-up names. If you have a browser you can control and they agree, you can record a website yourself in a test account.
+
+Watch the whole recording before using it. Look for real names, messages, codes, prices and claims, because the brand check can't read inside a recording. Leave out anything private or wrong. If you cut a wait or used made-up details, say so in the `note`.
 
 Never stage a chat as a real customer, or show the product doing something it doesn't do.
 

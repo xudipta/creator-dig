@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- The `video` skill can now show real screen recordings of an app or website, with a caption
+- It stops on missing or unsupported recordings, and on ones that are too short for the scene
+
 ## 0.2.0
 
 - New `video` skill: turns a script and your brand kit into a silent vertical video with animated text, staged chats and a logo ending

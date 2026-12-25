@@ -113,7 +113,7 @@ Use the whole workflow, or start at any step. Bring notes to `angle`, or a finis
 | Skill | Ask it | You get |
 |---|---|---|
 | [`brand`](plugins/creator-studio/skills/brand/SKILL.md) | "Make a brand kit from our website" | What you can honestly claim, how you sound and look, on one page |
-| [`video`](plugins/creator-studio/skills/video/SKILL.md) | "Turn this script into an animated reel" | A silent vertical video in your colours |
+| [`video`](plugins/creator-studio/skills/video/SKILL.md) | "Turn this script into an animated reel" | A silent vertical video in your colours, with your own screen recordings |
 
 `brand` asks how you know each claim is true. Paste the page into any chat and creator-dig writes inside it. Then ask `brand` to check the script.
 

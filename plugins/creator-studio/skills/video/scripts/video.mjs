@@ -8,7 +8,7 @@ import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const [command, boardPath, kitPath, outDir] = process.argv.slice(2);
-const TYPES = ["line", "chat", "end"];
+const TYPES = ["line", "chat", "screen", "end"];
 const list = (value) => (Array.isArray(value) ? value : []);
 const text = (value) => typeof value === "string" && value.trim() !== "";
 const words = (value) => (text(value) ? value.trim().split(/\s+/).length : 0);
@@ -29,6 +29,12 @@ function load(path) {
 }
 
 // ---------- checks ----------
+
+// How long a recording is, or 0 when that can't be found out.
+function clipLength(path) {
+  const probe = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], { encoding: "utf8" });
+  return Number.parseFloat(probe.stdout) || 0;
+}
 
 function rgb(hex) {
   const full = hex.length === 4 ? [...hex.slice(1)].map((c) => c + c).join("") : hex.slice(1);
@@ -64,13 +70,27 @@ function checkBoard(board, kit, here) {
     if (!TYPES.includes(scene.type)) errors.push(`${at}: type must be ${TYPES.join(", ")}`);
     if (!(scene.seconds > 0)) errors.push(`${at}: needs "seconds"`);
     else if (scene.seconds < readTime(scene)) errors.push(`${at}: too fast to read. Give it ${readTime(scene)} seconds or cut words`);
-    if (scene.type !== "chat" && !text(scene.text)) errors.push(`${at}: needs "text"`);
-    if (scene.type !== "chat" && words(scene.text) > 12) errors.push(`${at}: ${words(scene.text)} words. Keep it to 12, or split it`);
-    if (text(scene.highlight) && !String(scene.type === "chat" ? scene.caption : scene.text).includes(scene.highlight)) errors.push(`${at}: "${scene.highlight}" is not in its text`);
+    const said = !["chat", "screen"].includes(scene.type);
+    if (said && !text(scene.text)) errors.push(`${at}: needs "text"`);
+    if (said && words(scene.text) > 12) errors.push(`${at}: ${words(scene.text)} words. Keep it to 12, or split it`);
+    if (text(scene.highlight) && !String((said ? scene.text : scene.caption) ?? "").includes(scene.highlight)) errors.push(`${at}: "${scene.highlight}" is not in its text`);
     if (scene.type === "chat") {
       if (!list(scene.messages).length || list(scene.messages).length > 4) errors.push(`${at}: a chat needs 1 to 4 messages`);
       if (words(scene.caption) > 8) errors.push(`${at}: keep the caption to 8 words`);
       if (!text(scene.note)) errors.push(`${at}: a staged chat needs a "note", such as "Illustrative"`);
+    }
+    if (scene.type === "screen") {
+      if (!text(scene.caption)) errors.push(`${at}: a recording needs a "caption", because many people watch without sound`);
+      else if (scene.caption.length > 36) errors.push(`${at}: keep the caption to 36 letters`);
+      if (scene.from !== undefined && !(scene.from >= 0)) errors.push(`${at}: "from" is the second to start at, such as 1.5`);
+      if (scene.focus !== undefined && !(scene.focus >= 0 && scene.focus <= 100)) errors.push(`${at}: "focus" goes from 0 (top of the screen) to 100 (bottom)`);
+      if (!/\.(mp4|mov|webm)$/i.test(scene.clip ?? "")) errors.push(`${at}: "clip" must be an mp4, mov or webm recording`);
+      else if (!existsSync(join(here.board, scene.clip))) errors.push(`${at}: can't find ${scene.clip}`);
+      else {
+        const length = clipLength(join(here.board, scene.clip));
+        const end = (scene.from ?? 0) + scene.seconds;
+        if (length && end > length + 0.05) errors.push(`${at}: needs ${round(end)} seconds of ${scene.clip}, but it is ${round(length)} seconds long`);
+      }
     }
     if (text(scene.image) && !existsSync(join(here.board, scene.image))) errors.push(`${at}: can't find ${scene.image}`);
   });
@@ -115,9 +135,9 @@ function build(board, kit, here) {
   const look = kit.look.video;
   const assets = join(outDir, "assets");
   mkdirSync(assets, { recursive: true });
-  const asset = (folder, file) => {
-    copyFileSync(join(folder, file), join(assets, basename(file)));
-    return `assets/${basename(file)}`;
+  const asset = (folder, file, prefix = "") => {
+    copyFileSync(join(folder, file), join(assets, prefix + basename(file)));
+    return `assets/${prefix}${basename(file)}`;
   };
   const font = look.font_file ? `@font-face { font-family: "Brand"; src: url("${asset(here.kit, look.font_file)}"); font-weight: 300 800; }` : "";
   const family = look.font_file ? '"Brand", Inter' : "Inter";
@@ -154,6 +174,9 @@ function build(board, kit, here) {
       });
       parts.push(`<div id="${id}-chat" class="chat"><div class="bar"><i></i><i></i><span>${escape(scene.title ?? "Group chat")}</span></div>${bubbles.join("")}</div>`);
       moves.push(`rise("#${id}-chat", ${at});`);
+    } else if (scene.type === "screen") {
+      parts.push(`<h2 class="caption" style="font-size:${size(scene.caption, [[18, 76], [36, 62]])}px">${wordSpans(scene.caption, scene.highlight, id)}</h2>`);
+      if (i > 0) moves.push(`words(".${id}-w", ${round(at + 0.05)});`);
     } else {
       if (image) {
         parts.push(`<img id="${id}-img" class="${scene.type === "end" ? "logo" : "art"}" src="${image}" alt="">`);
@@ -169,9 +192,15 @@ function build(board, kit, here) {
       }
     }
     if (text(scene.note)) parts.push(`<div class="note">${escape(scene.note)}</div>`);
+    if (scene.type === "screen") parts.push(`<div id="${id}-frame" class="frame"></div>`);
     html.push(`<section id="${id}" class="clip scene${scene.tone === "accent" ? " on-accent" : ""}" data-start="${at}" data-duration="${scene.seconds}" data-track-index="1" style="--bg:${tone.background};--fg:${tone.text};--hot:${tone.hot}">
-  <div id="${id}-in" class="fill"><div id="${id}-dot" class="dot"></div><div class="safe">${parts.join("\n    ")}</div></div>
+  <div id="${id}-in" class="fill"><div id="${id}-dot" class="dot"></div><div class="safe${scene.type === "screen" ? " with-screen" : ""}">${parts.join("\n    ")}</div></div>
 </section>`);
+    if (scene.type === "screen") {
+      // HyperFrames times the video itself, so it sits beside the scene, over its empty frame.
+      html.push(`<div id="${id}-shot" class="shot"><video id="${id}-video" class="clip" src="${asset(here.board, scene.clip, `${id}-`)}" data-start="${at}" data-duration="${scene.seconds}" data-media-start="${scene.from ?? 0}" data-track-index="2" muted playsinline style="object-position:50% ${scene.focus ?? 0}%"></video></div>`);
+      if (i > 0) moves.push(`tl.fromTo("#${id}-shot, #${id}-frame", { y: 120 }, { y: 0, duration: 0.45, ease: "power3.out" }, ${at});`);
+    }
     if (i > 0) moves.push(`tl.fromTo("#${id}-in", { yPercent: 8, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.28, ease: "power3.out" }, ${at});`);
     moves.push(`tl.fromTo("#${id}-dot", { scale: 1, x: 0 }, { scale: 1.25, x: ${i % 2 ? 90 : -90}, duration: ${scene.seconds}, ease: "none" }, ${at});`);
     clock += scene.seconds;
@@ -209,6 +238,12 @@ h1, h2 { font-weight: 700; line-height: 1.08; letter-spacing: -0.02em; text-wrap
 .bubble b { display: block; font-size: 28px; font-weight: 600; color: #6a6a70; }
 .bubble.me { align-self: flex-end; background: ${look.accent}; color: ${readable(look.accent)}; }
 .bubble.brand { background: #ffffff; border: 3px solid ${look.accent}; }
+.with-screen { justify-content: flex-start; gap: 16px; }
+.with-screen .caption { height: 140px; display: flex; flex-wrap: wrap; align-content: flex-end; column-gap: 0.26em; }
+.frame, .shot { position: absolute; width: 660px; height: 740px; border-radius: 40px; }
+.frame { left: 0; top: 220px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.28); }
+.shot { left: 120px; top: 508px; overflow: hidden; }
+.shot video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .note { font-size: 30px; font-weight: 500; opacity: 0.85; }
 </style>
 </head>

@@ -13,6 +13,7 @@ function run(command, change = () => {}) {
   const board = example("video");
   const kit = example("brand");
   writeFileSync(join(dir, "logo.svg"), '<svg xmlns="http://www.w3.org/2000/svg"/>');
+  writeFileSync(join(dir, "logo.mp4"), "not a real recording");
   change(board, kit);
   writeFileSync(join(dir, "board.json"), JSON.stringify(board));
   writeFileSync(join(dir, "brand.json"), JSON.stringify(kit));
@@ -50,3 +51,20 @@ test("hard to read colours are caught", () => fails((_, kit) => { kit.look.video
 test("missing colours are named", () => fails((_, kit) => { delete kit.look.video; }, /look\.video\.background/));
 test("missing pictures are caught", () => fails((board) => { board.scenes[0].image = "nope.png"; }, /can't find nope\.png/));
 test("the brand kit is enforced", () => fails((board) => { board.scenes[2].text = "The best loaf in town."; }, /uses "best"/));
+
+const recording = (extra = {}) => (board) => {
+  board.scenes[1] = { type: "screen", seconds: 4, clip: "logo.mp4", from: 1.5, focus: 100, caption: "Order before you leave", note: "Real app", ...extra };
+};
+test("a recording is timed on its own, from the right second", () => {
+  const { code, html, out } = run("build", recording());
+  assert.equal(code, 0, out);
+  assert.match(html, /<div id="s2-shot" class="shot"><video [^>]*src="assets\/s2-logo\.mp4" data-start="3" data-duration="4" data-media-start="1\.5"[^>]* muted/);
+  assert.match(html, /object-position:50% 100%/);
+});
+test("a recording needs a caption", () => fails(recording({ caption: "" }), /needs a "caption"/));
+test("a missing recording is caught", () => fails(recording({ clip: "nope.mp4" }), /can't find nope\.mp4/));
+test("a recording in another format is caught", () => fails(recording({ clip: "logo.svg" }), /mp4, mov or webm/));
+test("a start point or focus that makes no sense is caught", () => {
+  fails(recording({ from: -1 }), /"from" is the second/);
+  fails(recording({ focus: 140 }), /"focus" goes from 0/);
+});
