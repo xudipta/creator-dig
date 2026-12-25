@@ -1,12 +1,17 @@
 {
   "name": "creator-dig",
-  "description": "Script-writing tools for short-form video creators",
+  "description": "Script and brand tools for short-form video creators",
   "owner": { "name": "xudipta" },
   "plugins": [
     {
       "name": "creator-dig",
       "source": "./plugins/creator-dig",
       "description": "Turns a creator's own stories and opinions into short-form video scripts that hold attention."
+    },
+    {
+      "name": "creator-studio",
+      "source": "./plugins/creator-studio",
+      "description": "Builds a brand kit with claims you can back up, and checks scripts against it."
     }
   ]
 }

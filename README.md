@@ -74,9 +74,19 @@ Use the whole workflow, or start at any step. Bring notes to `angle`, or a finis
 
 The skills use the open Agent Skills format. So far they have only been tested in Claude Code.
 
+## creator-studio
+
+A second, optional plugin for businesses. Its [`brand`](plugins/creator-studio/skills/brand/SKILL.md) skill builds a brand kit from your website or a short interview, asks how you know each claim is true, and gives you a one-page card to paste into any chat. creator-dig then writes inside it.
+
+```
+/plugin install creator-studio@creator-dig
+```
+
+Voice, music and video are planned next. See the [creator-studio README](plugins/creator-studio/README.md).
+
 ## Privacy
 
-creator-dig has no server and collects nothing. Your answers stay in your conversation with your AI tool.
+The plugins have no server and collect nothing. Your answers stay in your conversation with your AI tool.
 
 ## Contributing
 
