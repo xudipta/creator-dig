@@ -16,7 +16,8 @@ Common reasons people leave:
 - **Slow start:** greeting, introduction or context before the point
 - **Nothing open:** the question was answered and no new one replaced it
 - **Early payoff:** the best part came first, so there is no reason to stay
-- **Heard it before:** advice anyone could give
+- **Heard it before:** advice anyone could give, or a product line any competitor could say
+- **Turned into an ad:** the story stops and a list of features starts
 - **Fog:** abstract words with nothing to picture
 - **Repeat:** a line that says the last one again
 - **Broken promise:** the hook sets up something the script doesn't deliver
@@ -29,7 +30,7 @@ Common reasons people leave:
 3. **Keep:** the strongest line, so they don't edit it out.
 4. **Fixed script:** the full version with the changes.
 
-Keep their voice and their facts. Never invent a story or number to fix a weak line. If a line is weak because the material is missing, ask the one question that would fix it.
+Keep their voice and their facts. Never invent a story or number to fix a weak line. For a product, a replacement line must not claim more than their approved material does: "won't reply" is not the same as "stays out of it". If a line is weak because the material is missing, ask the one question that would fix it.
 
 When another skill is using this check on its own draft, make the fixes and skip the report.
 

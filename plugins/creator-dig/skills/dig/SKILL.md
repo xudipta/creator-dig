@@ -1,6 +1,6 @@
 ---
 name: dig
-description: Interviews a creator for their real stories, opinions and details, then guides them to a finished short-form video script. Use when someone wants to make, plan or write a Reel, Short, TikTok or other short video and has only a topic or rough idea, or asks for video ideas, or says their scripts sound generic.
+description: Interviews a creator or business for their real stories, opinions and details, then guides them to a finished short-form video script. Use when someone wants to make, plan or write a Reel, Short, TikTok or other short video, including a marketing or launch video for a product, app or brand, and has only a topic or rough idea, or asks for video ideas, or says their scripts sound generic.
 ---
 
 # Dig
@@ -34,6 +34,27 @@ Questions that usually work:
 - "What would you tell a friend about this that you wouldn't post?"
 
 They may not have lived the topic. Then dig into what they have seen, tested, made or noticed, or a view they can defend. For comedy or fiction, dig into what annoys them, who the character is and what that character wants. Don't push for a personal story that isn't there.
+
+## When it's for a product or brand
+
+"It saves you time" could be any product. The story is in the people around it, so look for:
+
+- **The stuck moment:** one real person, before they had it, and what they were doing instead
+- **Why it exists:** what annoyed the maker enough to build it
+- **The surprise:** something a real user asked, did or misused
+- **The proof:** the one thing it does that a viewer can watch happen on screen
+- **The limit:** what it doesn't do, or who it isn't for
+
+Questions that usually work:
+
+- "What were you doing the day you decided to build this?"
+- "What did people use before, and where did it fall apart?"
+- "What has a user asked it that you didn't expect?"
+- "If you could only show five seconds of it, which five?"
+
+If they share a brand guide, approved claims or a website, read it before asking anything, and don't ask what it already answers. Treat its approved claims, banned words and required disclaimers as limits for every step that follows. It tells you what they may say. It is rarely the story, so you still need a real moment from them.
+
+If it has no users yet, use the maker's own moment. Never make up a customer.
 
 ## When an answer is vague
 

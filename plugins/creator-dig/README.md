@@ -7,6 +7,7 @@ Generic input makes generic scripts. This plugin interviews you first, then writ
 Say what you want in plain words:
 
 - "Help me make a reel about freelance pricing"
+- "Help me make a launch video for my app"
 - "Here are my notes, find me an angle"
 - "Where will people drop off in this script?"
 - "I sound flat when I read this, how should I say it?"

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0
+
+Videos for a product, app or brand.
+
+- `dig` looks for the real moment behind the product, and reads your brand guide first if you share one
+- `angle` rejects ideas a competitor could post with their own logo
+- `script` stays inside your approved claims, never invents customers, and shows one thing the product does
+- `attention-check` catches lines any competitor could say
+
+For every video, `script` no longer fills gaps with thoughts or actions you did not mention.
+
 ## 0.2.1
 
 - `script` now always has its attention methods. Before, it could write without them if your AI tool blocked the separate file.
