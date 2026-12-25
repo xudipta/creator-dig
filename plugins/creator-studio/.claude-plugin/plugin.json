@@ -1,9 +1,9 @@
 {
   "name": "creator-studio",
-  "version": "0.1.0",
-  "description": "Builds a brand kit for your business: what you can honestly claim, how you sound and how you look. Checks your scripts against it.",
+  "version": "0.2.0",
+  "description": "Builds a brand kit for your business: what you can honestly claim, how you sound and how you look. Checks your scripts against it, and turns them into short animated videos.",
   "author": { "name": "xudipta" },
   "license": "MIT",
   "repository": "https://github.com/xudipta/creator-dig",
-  "keywords": ["brand", "marketing", "claims", "short-form", "creators"]
+  "keywords": ["brand", "marketing", "claims", "video", "short-form", "creators"]
 }

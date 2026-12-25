@@ -56,12 +56,17 @@ If you can write files, save `brand/brand.json` in **their** project, in the for
     { "text": "Yesterday's bread is half price.", "status": "approved", "proof": "Price list on the counter" },
     { "text": "We throw nothing away.", "status": "not_yet", "proof": "Needs a month of waste records" }
   ],
-  "look": { "colors": { "crust": "#a8642a" }, "fonts": { "titles": "Fraunces" }, "logo": "brand/logo.svg" },
+  "look": {
+    "colors": { "crust": "#a8642a" },
+    "fonts": { "titles": "Fraunces" },
+    "logo": "logo.svg",
+    "video": { "background": "#fbf4ea", "text": "#2a1c12", "accent": "#a8642a" }
+  },
   "links": ["crumbline.example"]
 }
 ```
 
-`name`, `what_it_is` and `claims` are required. Leave out anything you don't know.
+`name`, `what_it_is` and `claims` are required. Leave out anything you don't know. The logo path starts from the kit's own folder. `look.video` is only needed for the `video` skill: three brand colours, plus `font_file` if they have a font file they may use.
 
 If you can run commands, use `scripts/brand.mjs` in this skill's folder. It needs Node and nothing else. Do this yourself; don't ask them to.
 

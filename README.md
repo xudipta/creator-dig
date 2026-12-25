@@ -33,7 +33,7 @@ This repo has two plugins. Install one or both.
 | Plugin | Choose it if you want to | What it adds |
 |---|---|---|
 | **creator-dig** | Find your story and write the script | `dig`, `angle`, `script`, `attention-check`, `delivery` |
-| **creator-studio** | Keep your business's videos true and on brand | `brand` |
+| **creator-studio** | Keep your business's videos true and on brand, and make animated ones | `brand`, `video` |
 
 Most creators only need creator-dig.
 
@@ -113,8 +113,11 @@ Use the whole workflow, or start at any step. Bring notes to `angle`, or a finis
 | Skill | Ask it | You get |
 |---|---|---|
 | [`brand`](plugins/creator-studio/skills/brand/SKILL.md) | "Make a brand kit from our website" | What you can honestly claim, how you sound and look, on one page |
+| [`video`](plugins/creator-studio/skills/video/SKILL.md) | "Turn this script into an animated reel" | A silent vertical video in your colours |
 
-It asks how you know each claim is true. Paste the page into any chat and creator-dig writes inside it. Then ask `brand` to check the script. Voice, music and video are planned next.
+`brand` asks how you know each claim is true. Paste the page into any chat and creator-dig writes inside it. Then ask `brand` to check the script.
+
+`video` needs Claude Code or a similar tool, plus Node and FFmpeg. Voice is planned next.
 
 The skills use the open Agent Skills format. So far they have only been tested in Claude Code.
 

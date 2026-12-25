@@ -11,7 +11,7 @@
     {
       "name": "creator-studio",
       "source": "./plugins/creator-studio",
-      "description": "Builds a brand kit with claims you can back up, and checks scripts against it."
+      "description": "Builds a brand kit with claims you can back up, checks scripts against it, and makes animated videos."
     }
   ]
 }
