@@ -52,7 +52,7 @@ Save it as `videos/<short-name>/storyboard.json` in their project:
 
 ### Showing a real product
 
-If the script is about an app or website, ask for a screen recording. The real thing is more convincing than a staged chat.
+If the script is about an app or website, ask for a screen recording. The real thing is more convincing than a staged chat. If the brand kit has `tried`, film what is under `show` and leave out what is under `avoid`.
 
 ```
 { "type": "screen", "seconds": 4, "clip": "order.mp4", "from": 1.5, "focus": 100,

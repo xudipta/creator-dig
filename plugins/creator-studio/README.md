@@ -6,12 +6,13 @@ Your brand in one place, so every video says true things in the same voice. It p
 
 - "Make a brand kit for my bakery, here's our website"
 - "What can we honestly claim about our app?"
+- "Try our app like a new customer. What should we film?"
 - "Check this script against our brand"
 - "Turn this script into an animated reel"
 
 | Skill | What it does |
 |---|---|
-| `brand` | Builds your brand kit, asks for proof of each claim, and checks scripts against it |
+| `brand` | Builds your brand kit, asks for proof of each claim, tries your app or website if you say yes, and checks scripts against it |
 | `video` | Turns a script into a silent, animated vertical video in your colours, with screen recordings of your product if you have them |
 
 ## Install

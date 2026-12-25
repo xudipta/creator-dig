@@ -1,6 +1,6 @@
 ---
 name: brand
-description: Builds a brand kit for a business, product, app or creator, covering what they can honestly claim and the proof for it, tone, words to avoid, disclaimers, name pronunciation, colours and fonts. Also checks a script or caption against that kit. Use when someone wants a brand kit, brand guide, brand voice or approved claims, asks what they can say in marketing, or wants a script checked against their brand.
+description: Builds a brand kit for a business, product, app or creator, covering what they can honestly claim and the proof for it, tone, words to avoid, disclaimers, name pronunciation, colours and fonts. Can try the product as a new customer to see which claims hold up and what is worth filming. Also checks a script or caption against that kit. Use when someone wants a brand kit, brand guide, brand voice or approved claims, asks what they can say in marketing, wants their app or website tried out for marketing, or wants a script checked against their brand.
 ---
 
 # Brand
@@ -39,6 +39,26 @@ Write each claim narrowly, exactly as far as the proof goes. "Replies to most me
 
 This is a careful writing check, not legal advice. For health, money, children or safety, tell them to have a qualified person look.
 
+## Try the product
+
+A website says what a product should do. Using it shows what it does today. If the product is an app or website and you can control a browser, offer to try it as a first-time customer. If you can't, ask them to send a screen recording of someone using it, or to walk you through it step by step.
+
+Before you start, say what you will do and get a yes. Then:
+
+- Use made-up names and a test account. Never use their password or a real customer's details.
+- Don't pay, place a real order, post publicly or message real people. Stop just before that step.
+- Tell them about anything you leave behind, such as a test account.
+
+Go through it the way a customer would, on a phone-sized screen if that is what customers use. If people use it together, try it as two people. As you go:
+
+1. **Test the approved claims you can see.** If one fails, tell them, and suggest moving it to "not yet" or narrowing it. They decide.
+2. **Find the moments worth showing:** where it does something a stranger would understand in three seconds, without explanation.
+3. **Note what to keep off camera:** anything wrong, confusing or unfinished, and why. Try it twice before calling it a problem, and say so if you saw it only once.
+
+Describe only what you saw. Don't guess at causes, and don't turn one good try into a claim such as "always" or "in seconds". Give them the problems as a short list; don't report them anywhere else unless they ask.
+
+Save the result as `tried`. Try the product again before filming if it has changed.
+
 ## Save it
 
 If you can write files, save `brand/brand.json` in **their** project, in the format below. Don't save it inside this plugin. If the project is public, tell them the kit will be public too, and ask first.
@@ -62,11 +82,18 @@ If you can write files, save `brand/brand.json` in **their** project, in the for
     "logo": "logo.svg",
     "video": { "background": "#fbf4ea", "text": "#2a1c12", "accent": "#a8642a" }
   },
+  "tried": {
+    "on": "2026-12-20",
+    "as": "A first-time customer on a phone",
+    "steps": ["Open the site", "Pick a loaf", "Choose a pick-up time"],
+    "show": ["Yesterday's loaves appear with the old price crossed out"],
+    "avoid": [{ "what": "The pick-up time page", "why": "It showed times when the shop is closed" }]
+  },
   "links": ["crumbline.example"]
 }
 ```
 
-`name`, `what_it_is` and `claims` are required. Leave out anything you don't know. The logo path starts from the kit's own folder. `look.video` is only needed for the `video` skill: three brand colours, plus `font_file` if they have a font file they may use.
+`name`, `what_it_is` and `claims` are required. Leave out anything you don't know. The logo path starts from the kit's own folder. `look.video` is only needed for the `video` skill: three brand colours, plus `font_file` if they have a font file they may use. Leave out `tried` if nobody has tried the product, and never fill it in from a website.
 
 If you can run commands, use `scripts/brand.mjs` in this skill's folder. It needs Node and nothing else. Do this yourself; don't ask them to.
 
@@ -78,7 +105,7 @@ If you can't, do the same by reading carefully.
 
 ## Show it
 
-Give them the **brand card**: one page of plain text with the name and how to say it, what it is, who it's for, tone, what we can say, what we can't say yet, words to avoid, what must be shown, and the look. Tell them to save it and paste it into any chat where they want scripts, for example with creator-dig.
+Give them the **brand card**: one page of plain text with the name and how to say it, what it is, who it's for, tone, what we can say, what we can't say yet, words to avoid, what must be shown, what is worth filming and what to keep off camera, and the look. Tell them to save it and paste it into any chat where they want scripts, for example with creator-dig.
 
 Then list the **not yet** claims with what would prove each one. That is their to-do list. Ask whether anything on the card is wrong.
 
@@ -91,5 +118,6 @@ Look for:
 - **Numbers** with no approved claim behind them
 - **Missing disclaimers**
 - **Lines that don't sound like them**
+- **Anything under `tried.avoid`**, shown or promised
 
 The script check only catches words, copied "not yet" claims and numbers. Judge the meaning yourself. For each problem, quote the line, say what is wrong and give a replacement. If it is clean, say so and stop.
