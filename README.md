@@ -6,7 +6,7 @@
 
 **Everyone has the topic. Only you have the story.**
 
-A free plugin that interviews you, then writes your Reel, Short or TikTok script from your answers.
+A free plugin for Reels, Shorts and TikTok. It interviews you, finds your angle, writes the script,<br>flags where viewers may drop off, and shows you how to say it.
 
 [![CI](https://github.com/xudipta/creator-wf/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xudipta/creator-wf/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](plugins/creator-dig/LICENSE)
@@ -17,11 +17,11 @@ A free plugin that interviews you, then writes your Reel, Short or TikTok script
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-dark.svg">
-  <img src="docs/images/demo-light.svg" width="880" alt="Animated demo: a creator gives a vague answer about freelance pricing, creator-dig asks what really happened, and the bread bag story becomes a 30 second script.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/workflow-dark.svg">
+  <img src="docs/images/workflow-light.svg" width="880" alt="Animated workflow: dig interviews you, angle finds angles only you could make, script writes it, attention-check flags where viewers may drop off, and delivery shows you how to say each line.">
 </picture>
 
-<sub>Shortened from a real run. The creator and the story are invented for this demo.</sub>
+<sub>The example creator and story are invented.</sub>
 
 </div>
 
@@ -58,6 +58,8 @@ Give an AI tool only a topic and you get the script everyone else gets. creator-
 - **Honest about attention.** It marks where viewers may leave and why, with no virality scores or promises.
 
 ## Skills
+
+Use the whole workflow, or start at any step. Bring notes to `angle`, or a finished draft to `attention-check`.
 
 | Skill | Ask it | You get |
 |---|---|---|
