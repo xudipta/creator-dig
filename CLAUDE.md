@@ -6,7 +6,7 @@ This file is the project brief. Read it at the start of every session. It record
 
 Build a script-writing plugin that any short-form video creator can install in the AI tool they already use. It combines established attention and storytelling methods with the one thing generic AI scripts lack: the creator's own stories, opinions and voice.
 
-Making videos is out of scope for now. The earlier video pipeline is in `archive/`.
+There are two plugins. `creator-dig` finds the story and writes the script. `creator-studio` keeps the brand kit and, step by step, will make the audio and video. The earlier video pipeline is in `archive/`.
 
 ## Decisions
 
@@ -16,6 +16,8 @@ Making videos is out of scope for now. The earlier video pipeline is in `archive
 - **Claude first, portable by design.** Core instructions live in plain `SKILL.md` files (the open Agent Skills format). Keep them free of tool-specific features so they can move to Copilot, Codex, Cursor and others. Only claim support for a tool after testing it there.
 - **Free to start.** No servers, accounts or paid services without asking the owner. A hosted connector (MCP) for syncing and analytics is a later phase.
 - **Creators are not developers.** Skills speak plain language and never ask creators to edit files or run commands.
+- **Scripts and video stay separate plugins.** `creator-dig` needs no software and works in any chat. `creator-studio` may need Node, Python and voice models.
+- **Brand details never live in a plugin.** They stay in the business's own project. Examples in this repo use invented brands.
 - **The repo is public.** Never commit a creator's private material or interviews with real people.
 
 ## Archive
@@ -46,7 +48,7 @@ Other rules:
 
 ## Releases
 
-A release PR bumps `version` in `plugin.json` and adds a matching entry at the top of `CHANGELOG.md`. After it is merged, push a tag such as `v0.2.0` from `main` and the release workflow publishes it. Run `node scripts/check.mjs` to check versions, skills and links locally.
+A release PR bumps `version` in `plugin.json` and adds a matching entry at the top of that plugin's `CHANGELOG.md`. After it is merged, push a tag such as `creator-dig-v0.3.0` from `main` and the release workflow publishes it. Run `node scripts/check.mjs` to check versions, skills and links locally.
 
 ## Working agreements
 

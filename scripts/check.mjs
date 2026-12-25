@@ -1,13 +1,16 @@
 // Checks skill details, versions and local links. No dependencies.
-// Usage: node scripts/check.mjs [tag]   e.g. node scripts/check.mjs v0.2.0
+// Usage: node scripts/check.mjs [tag]   e.g. node scripts/check.mjs creator-dig-v0.3.0
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { dirname, join } from "node:path";
 
 const errors = [];
 const read = (path) => readFileSync(path, "utf8").replace(/\r\n/g, "\n");
-const changelog = read("CHANGELOG.md");
 const mainReadme = read("README.md");
+
+const tag = process.argv[2];
+if (tag && !readdirSync("plugins").some((plugin) => tag.startsWith(`${plugin}-v`)))
+  errors.push(`Tag ${tag} must look like <plugin>-v<version>`);
 
 for (const plugin of readdirSync("plugins")) {
   const root = `plugins/${plugin}`;
@@ -15,10 +18,9 @@ for (const plugin of readdirSync("plugins")) {
   const pluginReadme = read(`${root}/README.md`);
 
   // The newest changelog entry must match the plugin version.
-  const latest = changelog.match(/^## (\d+\.\d+\.\d+)/m)?.[1];
-  if (latest !== version) errors.push(`CHANGELOG.md starts at ${latest}, but ${plugin} is ${version}`);
-  const tag = process.argv[2];
-  if (tag && tag !== `v${version}`) errors.push(`Tag ${tag} does not match ${plugin} version ${version}`);
+  const latest = read(`${root}/CHANGELOG.md`).match(/^## (\d+\.\d+\.\d+)/m)?.[1];
+  if (latest !== version) errors.push(`${root}/CHANGELOG.md starts at ${latest}, but plugin.json says ${version}`);
+  if (tag?.startsWith(`${plugin}-v`) && tag !== `${plugin}-v${version}`) errors.push(`Tag ${tag} does not match ${plugin} version ${version}`);
 
   for (const skill of readdirSync(`${root}/skills`)) {
     const file = `${root}/skills/${skill}/SKILL.md`;
