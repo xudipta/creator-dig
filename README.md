@@ -8,7 +8,7 @@
 
 A free plugin for Reels, Shorts and TikTok. It interviews you, finds your angle, writes the script,<br>flags where viewers may drop off, and shows you how to say it.
 
-[![CI](https://github.com/xudipta/creator-wf/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xudipta/creator-wf/actions/workflows/ci.yml)
+[![CI](https://github.com/xudipta/creator-dig/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xudipta/creator-dig/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](plugins/creator-dig/LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757)](#quick-start)
 
@@ -30,8 +30,8 @@ A free plugin for Reels, Shorts and TikTok. It interviews you, finds your angle,
 In Claude Code, run:
 
 ```
-/plugin marketplace add xudipta/creator-wf
-/plugin install creator-dig@creator-wf
+/plugin marketplace add xudipta/creator-dig
+/plugin install creator-dig@creator-dig
 ```
 
 Then say what you want to make:
@@ -77,7 +77,7 @@ creator-dig has no server and collects nothing. Your answers stay in your conver
 
 ## Contributing
 
-Ideas and bug reports are welcome in [issues](https://github.com/xudipta/creator-wf/issues). Please open one before a pull request, and don't post private stories or real client details. [`CLAUDE.md`](CLAUDE.md) has the project brief and repo rules.
+Ideas and bug reports are welcome in [issues](https://github.com/xudipta/creator-dig/issues). Please open one before a pull request, and don't post private stories or real client details. [`CLAUDE.md`](CLAUDE.md) has the project brief and repo rules.
 
 [`archive/`](archive/) holds an earlier video-making pipeline, kept for reference.
 

@@ -4,6 +4,6 @@
   "description": "Interviews you for the stories and opinions only you have, then shapes them into a short-form video script that holds attention.",
   "author": { "name": "xudipta" },
   "license": "MIT",
-  "repository": "https://github.com/xudipta/creator-wf",
+  "repository": "https://github.com/xudipta/creator-dig",
   "keywords": ["creators", "script", "short-form", "reels", "shorts"]
 }
