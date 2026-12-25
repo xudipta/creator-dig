@@ -11,7 +11,17 @@ If you only have a topic with none of the creator's own material, use the `dig` 
 
 Every claim about the creator's life, results, numbers or quotes must come from them. Don't round up, strengthen or fill gaps. "Lost a client" does not become "lost everything". If the script would be better with a fact you don't have, leave it out and ask for it after the script.
 
+This covers small things too: what they thought, felt, typed or did next. "I sat there wondering how to ask again" is invented if they only said the client went quiet, and flagging it afterwards does not make it fine to write. Read each line that says "I", "my" or "we", and each shot that acts out their past, and find the words of theirs behind it. If there are none, cut it, or make it plainly about the viewer or people in general. A shorter script is better than a filled one.
+
 General facts about the world need to be true too. Flag any you aren't sure of.
+
+## When it's for a product or brand
+
+- **Claims:** say only what they told you or what their approved material says. Follow its banned words, and put required disclaimers on screen in *Show*. Without approved material, flag every claim about what the product does so they can confirm it.
+- **People:** no invented customers, testimonials or quotes. A dramatised scene is fine if it is labelled as one on screen.
+- **Story first:** the product arrives as the thing that changes the situation, not as the opening line.
+- **One thing it does, shown working.** Not a feature list. Prefer the real product on screen to describing it.
+- **Ending:** land the payoff, then one short next step, such as where to try it.
 
 ## Write it
 

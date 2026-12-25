@@ -15,6 +15,8 @@ If all you have is a topic, there is nothing to build an angle from. Use the `di
 
 For each candidate, imagine ten other creators in the niche. Could they post it unchanged? If so, drop it or sharpen it with something this creator said. A new hook on common advice still fails.
 
+For a product or brand, swap the logo. If a competitor could post it with their own name in it, drop it or sharpen it. A list of features always fails this.
+
 ## Offer three
 
 Make them genuinely different, not three wordings of one idea. Useful directions:

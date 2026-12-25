@@ -56,6 +56,7 @@ Give an AI tool only a topic and you get the script everyone else gets. creator-
 - **Pushes past vague answers.** Say "charge what you're worth" and it asks when that was true for you.
 - **Rejects generic angles.** Every idea has to pass an "only you" test.
 - **Never invents your story.** No made-up numbers, results or quotes. Each script lists its key claims so you can check them.
+- **Works for products too.** It looks for the real moment behind your app or business, and stays inside your brand guide if you share one.
 - **Ready to film alone.** Scripts come with timings and shots you can do on a phone.
 - **Honest about attention.** It marks where viewers may leave and why, with no virality scores or promises.
 
